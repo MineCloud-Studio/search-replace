@@ -1,0 +1,19 @@
+{
+  "name": "@c0dingbear/search-replace",
+  "version": "1.0.0",
+  "description": "A library to search and replace text in files using ripgrep.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "search",
+    "replace",
+    "ripgrep"
+  ],
+  "author": "@c0dingbear",
+  "license": "MIT",
+  "dependencies": {
+    "@vscode/ripgrep": "^1.15.14"
+  }
+}
